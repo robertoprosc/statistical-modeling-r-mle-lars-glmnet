@@ -1,0 +1,18 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local datasets not bundled
+data/raw/ObesityDataSet_raw_and_data_sinthetic.csv
+
+# Keep docs but avoid committing all heavy image assets
+docs/assets/*
+!docs/assets/.gitkeep
+
